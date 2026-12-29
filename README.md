@@ -185,6 +185,8 @@ A platform designed to support programming competitions and participant workflow
 
 `Flask` `MongoDB` `JavaScript` `CodeMirror`
 
+[↗ Live Demo](https://hactoverse-main.vercel.app/)
+
 </td>
 <td width="50%" valign="top">
 
@@ -202,6 +204,8 @@ An interactive quiz competition platform developed as part of the ACM technical 
 `React` `TypeScript` `Supabase` `Tailwind CSS`
 
 **Role:** Technical Team Co-Lead
+
+[↗ Live Demo](https://acm-quest.vercel.app/)
 
 </td>
 </tr>
@@ -222,6 +226,8 @@ A Smart India Hackathon internal-round project exploring a digital marketplace c
 `React` `JavaScript` `Supabase` `PostgreSQL` `Leaflet`
 
 **Role:** Frontend Development
+
+[↗ Live Demo](https://virasat-setu-roan.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -333,23 +339,18 @@ Currently strengthening my foundations in:
 
 ---
 
-## 06 — GitHub Dashboard
-
+<!-- GitHub Dashboard -->
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dipan2208&show_icons=true&hide_border=true&bg_color=071B33&title_color=48CAE4&icon_color=48CAE4&text_color=EAF8FF&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dipan2208&layout=compact&hide_border=true&bg_color=071B33&title_color=48CAE4&text_color=EAF8FF" />
+## 06 — GITHUB DASHBOARD
 
-<br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dipan2208&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=168AAD&icon_color=168AAD&text_color=263238" />
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dipan2208&hide_border=true&background=071B33&ring=48CAE4&fire=90E0EF&currStreakLabel=48CAE4&sideLabels=EAF8FF&dates=ADE8F4" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dipan2208&theme=default&hide_border=true&background=FFFFFF&ring=168AAD&fire=168AAD&currStreakLabel=168AAD" />
 
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipan2208&bg_color=071B33&color=EAF8FF&line=48CAE4&point=90E0EF&area=true&hide_border=true" />
+<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipan2208&bg_color=FFFFFF&color=263238&line=168AAD&point=168AAD&area=true&hide_border=true" />
 
 </div>
-
 ---
 
 <div align="center">
