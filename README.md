@@ -339,16 +339,18 @@ Currently strengthening my foundations in:
 
 ---
 
-<!-- GitHub Dashboard -->
+<!-- GITHUB DASHBOARD -->
 <div align="center">
 
-## 06 — GITHUB DASHBOARD
+<h2>
+  <img src="https://img.shields.io/badge/GITHUB- DASHBOARD-168AAD?style=for-the-badge&logo=github&logoColor=white" />
+</h2>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dipan2208&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=168AAD&icon_color=168AAD&text_color=263238" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Dipan2208&show_icons=true&theme=transparent&hide_border=true&title_color=48CAE4&text_color=FFFFFF&icon_color=ADE8F4&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dipan2208&theme=default&hide_border=true&background=FFFFFF&ring=168AAD&fire=168AAD&currStreakLabel=168AAD" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dipan2208&layout=compact&theme=transparent&hide_border=true&title_color=48CAE4&text_color=FFFFFF" />
 
-<img width="75%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipan2208&bg_color=FFFFFF&color=263238&line=168AAD&point=168AAD&area=true&hide_border=true" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dipan2208&theme=transparent&hide_border=true&ring=48CAE4&fire=00B4D8&currStreakLabel=ADE8F4&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" />
 
 </div>
 ---
