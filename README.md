@@ -2,14 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B33,35:123B5D,70:168AAD,100:48CAE4&height=240&section=header&text=DIPANJANA%20GHOSH&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20%20%7C%20%20SOFTWARE%20ENGINEERING%20%20%7C%20%20RESEARCH&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Dipan2208/Dipan2208/main/assets/profile-banner.webp"
-    width="100%"
-    alt="Dipanjana Ghosh - Developer Profile Banner"
-  />
-</div>
-
 # Hi, I'm Dipanjana Ghosh ✦
 
 ### Computer Science Undergraduate · AI/ML Enthusiast · Developer
@@ -26,6 +18,14 @@
 </div>
 
 ---
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Dipan2208/Dipan2208/main/assets/profile-banner.webp"
+    width="100%"
+    alt="Dipanjana Ghosh - Developer Profile Banner"
+  />
+</div>
 
 ## 01 — About Me
 
