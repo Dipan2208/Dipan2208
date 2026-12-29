@@ -1,29 +1,263 @@
-# Hey, I'm Dipanjana Ghosh 👋
+# ✦ DIPANJANA GHOSH
 
-### B.Tech CSE Undergraduate @ VIT-AP University
+<div align="center">
 
-**AI/ML Engineer in the making · Applied Research · Full-Stack Development · Edge Computing**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:240046,70:5A189A,100:C77DFF&height=230&section=header&text=DIPANJANA%20GHOSH&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Intelligent%20Things%20That%20Matter&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
 
-I enjoy building intelligent systems, exploring research problems, and turning ambitious ideas into functional software.
+### Computer Science Undergraduate · AI/ML Enthusiast · Developer
 
-[Portfolio](https://dipanjana-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dipanjana-ghosh-a99a522b6) · [GitHub](https://github.com/Dipan2208) · [Email](mailto:dipanjanaghosh489@gmail.com)
+*Turning ideas into intelligent, useful, and meaningful technology.*
+
+<a href="https://dipanjana-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-C77DFF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/dipanjana-ghosh-a99a522b6"><img src="https://img.shields.io/badge/LinkedIn-5A189A?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:dipanjanaghosh489@gmail.com"><img src="https://img.shields.io/badge/Email-7B2CBF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Dipan2208"><img src="https://img.shields.io/badge/GitHub-240046?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=Dipan2208&style=flat-square&color=9D4EDD&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
 
-## ✦ A little about me
+## ✧ A LITTLE ABOUT ME
 
-<img align="right" width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding animation"/>
+<img align="right" width="270" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-- 🎓 B.Tech in Computer Science & Engineering at VIT-AP.
-- 🔬 Winter Intern at IIIT Allahabad — DeLTA 2026.
-- 🤖 Interested in Artificial Intelligence, Machine Learning and Deep Learning.
-- 🧠 Exploring NLP, Computer Vision and Spatiotemporal Graph Neural Networks.
-- 📡 Experimenting with ESP32, Wi-Fi CSI and edge intelligence.
-- 💻 Building full-stack applications and research-oriented software.
-- 🏆 Hedera Certified Developer Associate (HCDA).
-- 🎨 Technical Co-Lead — ACM & Microsoft Student Chapters; Design Co-Lead — MLC & Bongojo.
+I'm **Dipanjana**, a Computer Science and Engineering undergraduate at **VIT-AP University**, passionate about exploring the intersection of software engineering, artificial intelligence, and real-world problem solving.
+
+I enjoy building projects that go beyond demonstrations — projects that explore practical challenges, experiment with intelligent systems, and create meaningful user experiences.
+
+- 🎓 B.Tech CSE @ VIT-AP University
+- 🧠 Exploring Artificial Intelligence & Machine Learning
+- 🌱 Building multilingual and agriculture-focused AI solutions
+- 🔬 Interested in research, deep learning, and intelligent systems
+- 💻 Practising Data Structures & Algorithms
+- ✨ Always learning, experimenting, and building
 
 <br clear="right"/>
+
+---
+
+## ✦ WHAT I'M BUILDING
+
+<div align="center">
+
+### Selected Projects
+
+*Ideas, experiments, and engineering turned into projects.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🌾 AGROVANTA</h3>
+
+**AI-Powered Multilingual Farmer Advisory Platform**
+
+An agricultural advisory platform designed to make intelligent farming assistance more accessible through multilingual NLP and plant disease image classification.
+
+- Multilingual AI advisory
+- Plant disease classification
+- MobileNetV2-based image model
+- FastAPI backend
+
+`Python` `FastAPI` `NLP` `Deep Learning`
+
+<a href="https://github.com/Dipan2208/AGROVANTA">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🌧️ TerraWatch</h3>
+
+**Rainfall Risk Intelligence & Monitoring**
+
+A weather-data-driven rainfall risk analysis system focused on locations across Andhra Pradesh, using historical weather observations and machine learning.
+
+- Historical weather data pipeline
+- Rainfall risk prediction
+- Calibrated Logistic Regression
+- FastAPI and PostgreSQL
+
+`Python` `Scikit-learn` `FastAPI` `PostgreSQL`
+
+<a href="https://github.com/Dipan2208/TerraWatch">↗ Explore Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🎬 EmotiStream AI</h3>
+
+**Emotion-Aware Movie Discovery**
+
+A movie discovery experience exploring emotion-aware recommendations and personalized entertainment.
+
+- Emotion-aware discovery
+- Movie information integration
+- Interactive React interface
+
+`React` `Vite` `OpenAI` `TMDB`
+
+<a href="https://github.com/Dipan2208/EmotiStream-AI">↗ Repository</a> · <a href="https://emoti-stream-ai.vercel.app/">Live Demo</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📧 Mailcheck</h3>
+
+**Email Verification & Validation Tool**
+
+A Flask-based utility that checks email validity using multiple verification signals.
+
+- DNS and MX checks
+- SMTP verification
+- Disposable email detection
+- CSV processing
+
+`Python` `Flask` `DNS` `SMTP`
+
+<a href="https://github.com/Dipan2208/mailcheck">↗ Repository</a> · <a href="https://mailcheck-rrl6.onrender.com/">Live Demo</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>⌨️ Hacktoverse</h3>
+
+**Coding Competition Platform**
+
+A web-based coding competition platform built to support programming challenges and participant workflows.
+
+`Python` `Flask` `MongoDB` `JavaScript`
+
+<a href="https://github.com/Dipan2208/Hactoverse">↗ Explore Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🕸️ Spidey-Tech</h3>
+
+**ACM Three-Round Quiz Platform**
+
+A quiz-platform project developed in a student-chapter technical team context. Served as Technical Team Co-Lead.
+
+`React` `TypeScript` `Supabase` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏛️ Virasat Setu</h3>
+
+**Heritage & Artisan Marketplace**
+
+A Smart India Hackathon internal-round project concept focused on connecting heritage, artisans, and digital discovery.
+
+`React` `JavaScript` `Supabase` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📡 SPECTER</h3>
+
+**Wi-Fi CSI-Based Human Presence Sensing**
+
+A research-oriented prototype exploring wireless signal characteristics for human presence detection.
+
+`ESP32` `Signal Processing` `Machine Learning`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/Dipan2208?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-5A189A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## ✧ MY TECH UNIVERSE
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,html,css&theme=dark" />
+
+### AI / ML & Data
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" />
+
+### Frameworks & Backend
+
+<img src="https://skillicons.dev/icons?i=react,vite,fastapi,flask,nodejs&theme=dark" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,vscode,postman,linux&theme=dark" />
+
+</div>
+
+---
+
+## ✦ BEYOND THE CODE
+
+<div align="center">
+
+| 💡 Area | ✧ Current Focus |
+|:---|:---|
+| Artificial Intelligence | Deep Learning, NLP, Computer Vision |
+| Software Development | Backend Engineering & Full-Stack Development |
+| Problem Solving | Data Structures & Algorithms |
+| Research | Intelligent Systems & Applied ML |
+| Career | AI/ML Internships & Software Engineering |
+
+</div>
+
+---
+
+## ✧ GITHUB ACTIVITY
+
+<div align="center">
+
+<a href="https://github.com/Dipan2208">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dipan2208&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0221&title_color=C77DFF&icon_color=9D4EDD&text_color=E0AAFF&rank_icon=github" />
+</a>
+<a href="https://github.com/Dipan2208">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dipan2208&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0221&title_color=C77DFF&text_color=E0AAFF" />
+</a>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Dipan2208&theme=midnight-purple&hide_border=true&background=0D0221&ring=C77DFF&fire=E0AAFF&currStreakLabel=C77DFF" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipan2208&bg_color=0D0221&color=E0AAFF&line=9D4EDD&point=C77DFF&area=true&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### ✧ KEEP BUILDING. KEEP QUESTIONING. KEEP GROWING. ✧
+
+*“The best way to predict the future is to build something that makes it possible.”*
+
+<a href="https://dipanjana-portfolio.vercel.app">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-C77DFF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:240046,70:5A189A,100:C77DFF&height=110&section=footer" width="100%" />
+
+</div>
 
 > *Curiosity drives the research. Engineering brings the ideas to life.*
 
