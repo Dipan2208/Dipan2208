@@ -352,6 +352,9 @@ Currently strengthening my foundations in:
 
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dipan2208&theme=transparent&hide_border=true&ring=48CAE4&fire=00B4D8&currStreakLabel=ADE8F4&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" />
 
+<!-- GitHub Contribution Graph -->
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipan2208&bg_color=071B33&color=FFFFFF&line=48CAE4&point=00B4D8&area=true&area_color=168AAD&title_color=48CAE4&hide_border=true&custom_title=Contribution%20Activity" />
+
 </div>
 ---
 
