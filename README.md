@@ -10,7 +10,7 @@
 
   <br/>
 
-  <!-- Quick Links & Badges -->
+    <!-- Quick Links & Badges -->
   <p>
     <a href="https://dipanjana-portfolio.vercel.app">
       <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -18,10 +18,10 @@
     <a href="https://github.com/Dipan2208">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
     </a>
-    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+    <a href="https://www.linkedin.com/in/dipanjana-ghosh-a99a522b6">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
-    <a href="mailto:YOUR-EMAIL@gmail.com">
+    <a href="mailto: dipanjanaghosh489@gmail.com">
       <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
   </p>
