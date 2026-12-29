@@ -145,7 +145,6 @@ An exploratory research direction involving graph-based temporal modelling and s
 
 `Python` `PyTorch` `GNN` `Deep Learning`
 
-**Context:** IIT Delhi — UNIVION: Chronos de Novo
 
 </td>
 <td width="50%" valign="top">
@@ -326,6 +325,7 @@ Currently strengthening my foundations in:
 - Technical Co-Lead — Microsoft Student Chapter
 - Design Co-Lead — MLC
 - Design Co-Lead — Bongojo
+- Member — IIEC 
 
 </td>
 </tr>
